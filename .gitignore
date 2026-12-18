@@ -1,0 +1,15 @@
+# SolidWorks lock, backup & simulation scratch files
+~$*.SLDPRT
+~$*.SLDASM
+~$*.SLDDRW
+*.bak
+*.tmp
+*.CWR
+*.FTR
+*.LCK
+*.ERR
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
